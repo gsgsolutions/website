@@ -25,7 +25,7 @@ GOLD = "#C9A24A"; DARK = (28, 25, 21); CREAM = "#F4F1E8"
 ASS_GOLD = "&H004AA2C9"  # ASS colours are &HAABBGGRR
 TERMS = "On qualifying projects. Limited time. See details."
 FPS = 30
-ASPECTS = {"9x16": (1080, 1920), "4x5": (1080, 1350), "1x1": (1080, 1080)}
+ASPECTS = {"9x16": (1080, 1920), "4x5": (1080, 1350), "1x1": (1080, 1080), "16x9": (1920, 1080)}
 F_BLACK = "/usr/share/fonts/opentype/inter/Inter-Black.otf"
 F_XB = "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf"
 F_SB = "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf"
@@ -343,6 +343,16 @@ def make_srt(v, total, path):
             f.write(f"{i}\n{ts_srt(a)} --> {ts_srt(b)}\n{t}\n\n")
 
 
+def landscape(seg, W, H):
+    out = seg.replace(".mp4", "_land.mp4")
+    fc = (f"[0:v]split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+          f"boxblur=40:3,eq=brightness=-0.22[bg];[b]scale=-2:{H}:flags=lanczos[fg];"
+          f"[bg][fg]overlay=(W-w)/2:0,setsar=1[v]")
+    run(["ffmpeg", "-v", "error", "-y", "-i", seg, "-filter_complex", fc, "-map", "[v]", "-c:v", "libx264",
+         "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p", "-an", "-r", str(FPS), out])
+    return out
+
+
 def render(vid):
     v = V[vid]
     name = f"{vid}_{v['slug']}"
@@ -352,7 +362,10 @@ def render(vid):
     assert all(1.5 <= s[2] <= 3.0 or i == 0 for i, s in enumerate(v["shots"])), vid
     for asp, (W, H) in ASPECTS.items():
         d = os.path.join(WORK, name, asp); os.makedirs(d, exist_ok=True)
-        segs = [render_shot(i, s, W, H, d) for i, s in enumerate(v["shots"])]
+        if W > H:  # landscape: render the shot at 4:5, then centre it over a blurred copy of itself
+            segs = [landscape(render_shot(i, s, 1080, 1350, d), W, H) for i, s in enumerate(v["shots"])]
+        else:
+            segs = [render_shot(i, s, W, H, d) for i, s in enumerate(v["shots"])]
         end, png = render_end(v["offer"], W, H, d)
         lst = os.path.join(d, "list.txt")
         open(lst, "w").write("".join(f"file '{s}'\n" for s in segs + [end]))

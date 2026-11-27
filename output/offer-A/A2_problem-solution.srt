@@ -1,44 +1,29 @@
 1
-00:00:00,150 --> 00:00:03,000
+00:00:00,250 --> 00:00:03,000
 Tired of your
 outdated bathroom?
 
 2
-00:00:03,000 --> 00:00:05,000
-Demo day:
-out with the old tile.
-
-3
-00:00:05,000 --> 00:00:07,000
-Stripped down
+00:00:03,100 --> 00:00:07,000
+We took it down
 to the studs.
 
+3
+00:00:07,100 --> 00:00:12,000
+New tub, new plumbing,
+new tile.
+
 4
-00:00:07,000 --> 00:00:09,500
-A new tub and
-new plumbing.
-
-5
-00:00:09,500 --> 00:00:12,000
-Large-format tile
-with a built-in niche.
-
-6
-00:00:12,000 --> 00:00:14,000
+00:00:12,100 --> 00:00:16,500
 The same bathroom,
 finished.
 
-7
-00:00:14,000 --> 00:00:16,500
-From demo day
-to done.
-
-8
-00:00:16,500 --> 00:00:20,000
+5
+00:00:16,600 --> 00:00:20,000
 One project manager
 from start to finish.
 
-9
+6
 00:00:20,000 --> 00:00:25,000
 $1,500 OFF your remodel
 Free Estimate · (972) 559-4624 · Rowlett & DFW
