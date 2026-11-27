@@ -1,0 +1,35 @@
+A2_problem-solution: ad copy (Offer A)
+
+PRIMARY TEXT: SHORT
+Tired of your outdated kitchen? Get $1,500 off your remodel with GSG Solutions, Rowlett & DFW. Free estimates: (972) 559-4624
+
+PRIMARY TEXT: MEDIUM
+Dark cabinets, worn counters, and sometimes damage behind the walls.
+
+GSG fixes it the right way, then builds the kitchen you actually want. One dedicated project manager from start to finish, plus a 1-year workmanship warranty.
+
+$1,500 off your remodel, contract signed by December 31, 2026.
+
+PRIMARY TEXT: BULLETS
+Outdated kitchen? Here's how GSG handles it:
+
+✔ Free in-home estimate
+✔ Hidden damage fixed right, not covered up
+✔ New cabinets, counters, islands
+✔ Dedicated project manager on every job
+✔ 1-year workmanship warranty
+
+$1,500 OFF your remodel, sign by 12/31/2026.
+Call (972) 559-4624
+
+HEADLINE (32 chars)
+Outdated Kitchen? Get $1,500 Off
+
+DESCRIPTION
+Free estimates · Rowlett & DFW
+
+CTA BUTTON
+Get Quote
+
+OFFER TERMS (for landing page / lead form)
+Offer: $1,500 off a GSG remodel. Contract must be signed by December 31, 2026. One per household. Cannot be combined with other offers.
