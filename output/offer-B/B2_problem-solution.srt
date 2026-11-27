@@ -11,7 +11,7 @@ termite damage.
 3
 00:00:05,500 --> 00:00:08,000
 Rotted studs
-can't hold tile.
+can't support tile.
 
 4
 00:00:08,000 --> 00:00:10,500
@@ -20,13 +20,13 @@ the framing.
 
 5
 00:00:10,500 --> 00:00:13,000
-Waterproofed
-and leveled.
+Then we waterproofed
+and leveled the walls.
 
 6
 00:00:13,000 --> 00:00:15,500
-Before a single
-tile goes up.
+All before
+the first tile went up.
 
 7
 00:00:15,500 --> 00:00:18,000
@@ -35,8 +35,8 @@ glass shower door.
 
 8
 00:00:18,000 --> 00:00:20,000
-Same bathroom.
-Rockwall, TX.
+The same bathroom
+in Rockwall, TX.
 
 9
 00:00:20,000 --> 00:00:25,000
