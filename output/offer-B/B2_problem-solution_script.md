@@ -1,21 +1,21 @@
 # B2_problem-solution  (Offer B: FREE SHOWER DOOR)
 
-Length 25s · 30fps · no voiceover (silent AAC track): captions carry the message, so it works with sound off.
+**Project:** Project 6 (Rockwall): one job, shown start to finish.
+
+Length 25s · 30fps · no voiceover (silent AAC track); captions carry the message.
 Offer badge "FREE SHOWER DOOR" on screen 1.0–4.5s and again on the end card.
 
-## Shots & on-screen text
-
-| Time (s) | Source | Label | Caption |
+| Time (s) | Source | Stage | Caption |
 |---|---|---|---|
-| 0.0–1.5 | `U:bathroom-before-tub-curtain.jpg` @0s |  | Tired of your **outdated bathroom?** |
-| 1.5–3.0 | `U:clip6_4E417110.mov` @1.8s |  | Tired of your **outdated bathroom?** |
-| 3.0–5.0 | `U:clip6_4E417110.mov` @7.5s |  | We rebuild it from the **studs up.** |
-| 5.0–7.5 | `W:rockwall-shower-waterproofing.jpg` @0s |  | New **waterproofing.** |
-| 7.5–10.0 | `U:tub-surround-tile-in-progress.jpg` @0s |  | New **tile.** |
-| 10.0–12.5 | `U:clip5_278a3b0d.mp4` @0.0s |  | New **fixtures.** |
-| 12.5–15.0 | `U:shower-glass-door-install-handle.jpg` @0s |  | And your **glass door?** |
-| 15.0–17.5 | `U:clip3_IMG_3255.mov` @2.6s |  | It's **on us.** |
-| 17.5–20.0 | `U:clip3_IMG_3255.mov` @10.6s |  | **You choose** the style. |
+| 0.0–1.5 | `W:p6-rockwall-reel.mp4` @3.0s (clean band of reel) | BEFORE | Tired of your **outdated bathroom?** |
+| 1.5–3.0 | `W:p6-rockwall-reel.mp4` @4.5s (clean band of reel) | BEFORE | Tired of your **outdated bathroom?** |
+| 3.0–5.5 | `W:p6-rockwall-reel.mp4` @5.5s (clean band of reel) | DEMO | Demo uncovered **termite damage.** |
+| 5.5–8.0 | `W:p6-rockwall-reel.mp4` @8.5s (clean band of reel) | DEMO | Rotted studs can't hold tile. |
+| 8.0–10.5 | `W:p6-rockwall-reel.mp4` @12.0s (clean band of reel) | REBUILD | So we **rebuilt** the framing. |
+| 10.5–13.0 | `W:p6-rockwall-waterproofing.jpg` | WATERPROOFING | **Waterproofed** and leveled. |
+| 13.0–15.5 | `W:p6-rockwall-reel.mp4` @17.0s (clean band of reel) | WATERPROOFING | Before a single tile goes up. |
+| 15.5–18.0 | `W:p6-rockwall-after.jpg` | AFTER | Finished with a **glass shower door.** |
+| 18.0–20.0 | `W:p6-rockwall-after-2.png` | AFTER | Same bathroom. **Rockwall, TX.** |
 | 20.0–25.0 | END CARD | | GSG logo · FREE glass shower door with your bathroom remodel · FREE ESTIMATE · (972) 559-4624 · Rowlett & DFW · _On qualifying projects. Limited time. See details._ |
 
-`W:` = footage/website/ (from gsgsolutionsconstruction.com) · `U:` = footage/uploads-2026-11-27/ · `WV:` = website video
+`W:` = footage/website/ · `U:` = footage/uploads-2026-11-27/

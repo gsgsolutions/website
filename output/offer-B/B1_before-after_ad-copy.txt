@@ -1,21 +1,21 @@
 B1_before-after: ad copy (Offer B)
 
 PRIMARY TEXT: SHORT
-From shower curtain to glass door. Get a FREE glass shower door with your bathroom remodel. Rowlett & DFW: (972) 559-4624
+Same bathroom, one remodel: old tub out, walk-in shower with a glass door in. Get the glass door FREE with your bathroom remodel. (972) 559-4624
 
 PRIMARY TEXT: MEDIUM
-Real GSG bathroom projects, from demo day to the final glass door.
+This bathroom started with an old tub.
 
-Right now, when you sign a full bathroom remodel by December 31, 2026, your glass shower door is free. You choose it from our selection.
+GSG pulled it out, built a tiled walk-in shower, and finished it with a glass shower door.
 
-Book your free estimate today.
+Sign a full bathroom remodel by December 31, 2026 and your glass shower door is free. You choose it from our selection. Book your free estimate today.
 
 PRIMARY TEXT: BULLETS
-Your bathroom remodel with GSG Solutions:
+One bathroom, before to after:
 
-✔ Down to the studs, rebuilt right
-✔ New tile and fixtures
-✔ FREE glass shower door, chosen from our selection
+✔ Old tub out
+✔ Walk-in shower, floor-to-ceiling tile
+✔ FREE glass shower door, your choice from our selection
 ✔ Dedicated project manager
 ✔ 1-year workmanship warranty
 
@@ -37,3 +37,4 @@ Offer: free glass shower door, chosen from GSG's selection, with a full bathroom
 TARGETING (Ads Manager)
 Location: Rowlett, TX, +30 mi radius (covers Rockwall, Garland, Sachse, Wylie, Mesquite, Dallas). People living in this location.
 Placements: Advantage+ placements; 9x16 for Reels/Stories, 4x5 for Feed, 1x1 as fallback.
+

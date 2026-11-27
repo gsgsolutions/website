@@ -1,21 +1,21 @@
 # A2_problem-solution  (Offer A: $1,500 OFF)
 
-Length 25s · 30fps · no voiceover (silent AAC track): captions carry the message, so it works with sound off.
+**Project:** Project 1 (bathroom): one job, shown start to finish.
+
+Length 25s · 30fps · no voiceover (silent AAC track); captions carry the message.
 Offer badge "$1,500 OFF" on screen 1.0–4.5s and again on the end card.
 
-## Shots & on-screen text
-
-| Time (s) | Source | Label | Caption |
+| Time (s) | Source | Stage | Caption |
 |---|---|---|---|
-| 0.0–1.5 | `W:gsg-kitchen-remodel-with-wood-cabinets-and-new-counters.jpg` @0s |  | Tired of your **outdated kitchen?** |
-| 1.5–3.0 | `W:plano-kitchen-before-sink-wall.jpg` @0s |  | Tired of your **outdated kitchen?** |
-| 3.0–5.0 | `W:plano-kitchen-before-cabinets.jpg` @0s |  | Dark cabinets. Worn counters. |
-| 5.0–7.5 | `W:plano-kitchen-demo-damaged-wall.jpg` @0s |  | Sometimes, **damage** behind the walls. |
-| 7.5–10.0 | `W:rowlett-full-house-kitchen-cabinets.jpg` @0s |  | We fix it **right**, down to the framing. |
-| 10.0–12.5 | `W:plano-kitchen-after-white-shaker-cabinets.jpg` @0s | AFTER | Then build the kitchen you **actually want.** |
-| 12.5–15.0 | `W:garland-tx-kitchen-waterfall-island-pool-view.jpg` @0s |  | New **cabinets.** New **counters.** |
-| 15.0–17.5 | `W:plano-kitchen-after-island.jpg` @0s |  | A real **island.** |
-| 17.5–20.0 | `W:rowlett-tx-white-kitchen-island-open-concept.jpg` @0s |  | One **project manager**, start to finish. |
+| 0.0–1.5 | `U:bathroom-before-tub-curtain.jpg` | BEFORE | Tired of your **outdated bathroom?** |
+| 1.5–3.0 | `U:bathroom-before-tub-curtain.jpg` | BEFORE | Tired of your **outdated bathroom?** |
+| 3.0–5.0 | `U:clip6_4E417110.mov` @1.8s | DEMO | Demo day: out with the **old tile.** |
+| 5.0–7.5 | `U:clip6_4E417110.mov` @3.6s | DEMO | Everything comes out. |
+| 7.5–10.0 | `U:clip6_4E417110.mov` @6.5s | DEMO | Down to the **studs.** |
+| 10.0–12.5 | `U:tub-surround-tile-in-progress.jpg` | TILE | New **large-format tile.** |
+| 12.5–15.0 | `U:tub-surround-tile-in-progress.jpg` | TILE | Built-in **niche**, set level. |
+| 15.0–17.5 | `W:p1-bath-after.jpg` | AFTER | Same bathroom. **Finished.** |
+| 17.5–20.0 | `W:p1-bath-after.jpg` | AFTER | One **project manager**, start to finish. |
 | 20.0–25.0 | END CARD | | GSG logo · $1,500 OFF your remodel · FREE ESTIMATE · (972) 559-4624 · Rowlett & DFW · _On qualifying projects. Limited time. See details._ |
 
-`W:` = footage/website/ (from gsgsolutionsconstruction.com) · `U:` = footage/uploads-2026-11-27/ · `WV:` = website video
+`W:` = footage/website/ · `U:` = footage/uploads-2026-11-27/

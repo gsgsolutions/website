@@ -1,21 +1,23 @@
 B2_problem-solution: ad copy (Offer B)
 
 PRIMARY TEXT: SHORT
-Tired of your outdated bathroom? Get a FREE glass shower door with your bathroom remodel. Free estimates: (972) 559-4624
+Tired of your outdated bathroom? In this Rockwall remodel, demo uncovered termite damage. We rebuilt it right. Get a FREE glass shower door with your bathroom remodel. (972) 559-4624
 
 PRIMARY TEXT: MEDIUM
-Still fighting a shower curtain?
+This Rockwall, TX bathroom looked fine until demo day: the studs behind the tile were termite-damaged.
 
-GSG remodels your bathroom from the studs up: waterproofing, tile, fixtures, done right. Sign a full bathroom remodel by December 31, 2026 and your glass shower door is free. You choose the style from our selection.
+We stopped, rebuilt the framing, waterproofed and leveled the walls before a single tile went up, then finished it with a glass shower door.
+
+Sign a full bathroom remodel by December 31, 2026 and your glass shower door is free.
 
 PRIMARY TEXT: BULLETS
-Outdated bathroom? Here's the GSG fix:
+What happens behind the tile matters:
 
-✔ Demo down to the studs
-✔ Proper waterproofing before tile
-✔ New tile & fixtures
+✔ Damaged framing replaced, not covered up
+✔ Walls waterproofed & leveled before tile
 ✔ FREE glass shower door, your choice from our selection
 ✔ 1-year workmanship warranty
+✔ Free estimates
 
 Full bathroom remodel signed by 12/31/2026.
 Call (972) 559-4624
@@ -35,3 +37,4 @@ Offer: free glass shower door, chosen from GSG's selection, with a full bathroom
 TARGETING (Ads Manager)
 Location: Rowlett, TX, +30 mi radius (covers Rockwall, Garland, Sachse, Wylie, Mesquite, Dallas). People living in this location.
 Placements: Advantage+ placements; 9x16 for Reels/Stories, 4x5 for Feed, 1x1 as fallback.
+
