@@ -13,7 +13,7 @@ Sign a full bathroom remodel by December 31, 2026 and your glass shower door is 
 PRIMARY TEXT: BULLETS
 Bathroom remodeling by a local DFW team:
 
-✔ Based in Rowlett, serving Rockwall, Garland, Sachse, Wylie, Mesquite & Dallas
+✔ Based in Rowlett, serving 30 miles around: Rockwall, Garland, Sachse, Wylie, Mesquite & the Dallas area
 ✔ 15 years of construction experience on our team
 ✔ Insured & Google Guaranteed
 ✔ Dedicated project manager on every job
@@ -33,3 +33,7 @@ Call Now
 
 OFFER TERMS (for landing page / lead form)
 Offer: free glass shower door, chosen from GSG's selection, with a full bathroom remodel. Contract must be signed by December 31, 2026.
+
+TARGETING (Ads Manager)
+Location: Rowlett, TX, +30 mi radius (covers Rockwall, Garland, Sachse, Wylie, Mesquite, Dallas). People living in this location.
+Placements: Advantage+ placements; 9x16 for Reels/Stories, 4x5 for Feed, 1x1 as fallback.

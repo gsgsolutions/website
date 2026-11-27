@@ -13,7 +13,7 @@ Get $1,500 off your remodel when you sign by December 31, 2026.
 PRIMARY TEXT: BULLETS
 Why DFW homeowners choose GSG Solutions:
 
-✔ Based in Rowlett, serving Rockwall, Garland, Sachse, Wylie, Mesquite & Dallas
+✔ Based in Rowlett, serving 30 miles around: Rockwall, Garland, Sachse, Wylie, Mesquite & the Dallas area
 ✔ 15 years of construction experience on our team
 ✔ 50+ projects completed since 2024
 ✔ Licensed subcontractors, insured, Google Guaranteed
@@ -33,3 +33,7 @@ Call Now
 
 OFFER TERMS (for landing page / lead form)
 Offer: $1,500 off a GSG remodel. Contract must be signed by December 31, 2026. One per household. Cannot be combined with other offers.
+
+TARGETING (Ads Manager)
+Location: Rowlett, TX, +30 mi radius (covers Rockwall, Garland, Sachse, Wylie, Mesquite, Dallas). People living in this location.
+Placements: Advantage+ placements; 9x16 for Reels/Stories, 4x5 for Feed, 1x1 as fallback.
