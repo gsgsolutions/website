@@ -16,12 +16,13 @@ SHOTS = [  # (source, in, dur, motion, darkness 0..1)
     (N+"1D54EFCB-D9F5-43E5-8ED5-B5B68598CE6D.mov", 1.5, 2.2, None, .55),
     (N+"fd49d74e-5c57-48ec-bdd8-993813877d57.mp4", 0.3, 2.0, None, .55),
     (N+"IMG_5715.mov", 5.0, 2.3, None, .55),
-    (N+"IMG_5716.mov", 3.0, 1.5, None, .55),
-    (N+"rockwall-after-gold-sliding-door.jpg", 0, 2.5, "push", .25),
-    ("W:p6-rockwall-after-2.png", 0, 2.0, "pull", .25),
+    (N+"IMG_5716.mov", 3.0, 2.3, None, .55),
+    (N+"rockwall-after-gold-sliding-door.jpg", 0, 2.3, "push", .25),
+    ("W:p6-rockwall-after-2.png", 0, 2.2, "pull", .25),
 ]
-END_DUR = 5.0
-MUSIC = os.path.join(R.REPO, "output/offer-B/motion/music.mp3")
+END_DUR = 5.2
+VO = [(0.25, "vo1.mp3"), (3.1, "vo2.mp3"), (7.7, "vo3.mp3"), (16.5, "vo4.mp3"), (20.95, "vo5.mp3")]
+MUSIC = os.path.join(R.REPO, "output/offer-B/motion/music_upbeat.mp3")
 GOLD = V.ASS_GOLD; WHITE = "&H00FFFFFF"; MUTED = "&H00A8B5B9"
 
 
@@ -52,18 +53,18 @@ def ass(W, H, path):
     ln(3.80, 7.55, "with your full bathroom remodel", mid + fs(205), fs(46), MUTED, "Inter SemiBold", False)
     # 3) trust list 7.6-14.3
     items = ["15 years of experience", "Licensed subcontractors", "Insured", "Google Guaranteed", "1-year workmanship warranty"]
-    ln(7.65, 15.45, "WHY DFW HOMEOWNERS CHOOSE GSG", mid - fs(250), fs(40), GOLD, "Inter SemiBold", False, "\\fsp4")
+    ln(7.65, 16.25, "WHY DFW HOMEOWNERS CHOOSE GSG", mid - fs(250), fs(40), GOLD, "Inter SemiBold", False, "\\fsp4")
     x0 = cx - fs(400)
     for i, it in enumerate(items):
         y = mid - fs(140) + i * fs(92)
-        ev.append(f"Dialogue: 1,{R.ts_ass(7.95+i*.35)},{R.ts_ass(15.45)},Base,,0,0,0,,{{\\an4\\fnDejaVu Sans\\b1\\fs{fs(54)}\\c{GOLD}\\bord0\\shad2\\4a&H60&\\fad(220,200)\\pos({x0},{y})}}✓")
-        ln(7.95+i*.35, 15.45, it, y, fs(56), WHITE, "Inter", True, "", an=4, x=x0 + fs(80))
+        ev.append(f"Dialogue: 1,{R.ts_ass(7.95+i*.35)},{R.ts_ass(16.25)},Base,,0,0,0,,{{\\an4\\fnDejaVu Sans\\b1\\fs{fs(54)}\\c{GOLD}\\bord0\\shad2\\4a&H60&\\fad(220,200)\\pos({x0},{y})}}✓")
+        ln(7.95+i*.35, 16.25, it, y, fs(56), WHITE, "Inter", True, "", an=4, x=x0 + fs(80))
     # 4) result + choose door 14.3-19.0 (text low so the finished shower shows)
     low = int(H * (.58 if tall else .80))
-    ln(15.60, 19.95, "You choose the door.", low - fs(70), fs(84))
-    ln(15.95, 19.95, "From our selection of glass shower doors.", low + fs(20), fs(42), "&H00F0F0F0", "Inter SemiBold", False)
-    ev.append(f"Dialogue: 2,{R.ts_ass(16.35)},{R.ts_ass(19.95)},Pill,,0,0,0,,{{\\an5\\pos({cx},{low + fs(115)})\\fad(220,200)\\fscx90\\fscy90\\t(0,250,\\fscx100\\fscy100)}}  SIGN BY JANUARY 1, 2027  ")
-    ln(15.60, 19.95, "ROCKWALL, TX  ·  FINISHED", int(H * (.17 if tall else .07)), fs(38), GOLD, "Inter SemiBold", False, "\\fsp5")
+    ln(16.40, 20.75, "You choose the door.", low - fs(70), fs(84))
+    ln(16.80, 20.75, "From our selection of glass shower doors.", low + fs(20), fs(42), "&H00F0F0F0", "Inter SemiBold", False)
+    ev.append(f"Dialogue: 2,{R.ts_ass(17.20)},{R.ts_ass(20.75)},Pill,,0,0,0,,{{\\an5\\pos({cx},{low + fs(115)})\\fad(220,200)\\fscx90\\fscy90\\t(0,250,\\fscx100\\fscy100)}}  SIGN BY JANUARY 1, 2027  ")
+    ln(16.40, 20.75, "ROCKWALL, TX  ·  FINISHED", int(H * (.17 if tall else .07)), fs(38), GOLD, "Inter SemiBold", False, "\\fsp5")
     hdr = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "ScaledBorderAndShadow: yes", "",
            "[V4+ Styles]", "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
            "Style: Base,Inter,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H60000000,0,0,0,0,100,100,0,0,1,0,2,5,0,0,0,1",
@@ -105,9 +106,16 @@ def render(asp):
         fc.append(f"{prev}[{k}:v]xfade=transition=fade:duration={0.5 if k == len(segs) else V.T}:offset={off:.3f}[x{k}]"); prev = f"[x{k}]"
     fc.append(f"{prev}vignette=PI/7,ass={a},trim=duration={total},setpts=PTS-STARTPTS,format=yuv420p[v]")
     mi = len(segs) + 1
-    fc.append(f"[{mi}:a]atrim=0:{total},afade=t=in:d=0.4,afade=t=out:st={total-1.8}:d=1.8,loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000[a]")
+    mdir = os.path.dirname(MUSIC); vin = []; vl = []
+    for j, (t0, f) in enumerate(VO):
+        vin += ["-i", os.path.join(mdir, f)]
+        vl.append(f"[{mi+1+j}:a]adelay={int(t0*1000)}|{int(t0*1000)},aresample=48000[v{j}]")
+    fc += vl
+    fc.append("".join(f"[v{j}]" for j in range(len(VO))) + f"amix=inputs={len(VO)}:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[vo]")
+    fc.append(f"[{mi}:a]atrim=0:{total},volume=-17dB,afade=t=in:d=0.3,afade=t=out:st={total-1.5}:d=1.5,aresample=48000[mu]")
+    fc.append("[vo][mu]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.89[a]")
     out = os.path.join(R.REPO, "output/offer-B", f"B4_glass-door-offer_{asp}.mp4")
-    R.run(["ffmpeg", "-v", "error", "-y", *inp, "-stream_loop", "-1", "-i", MUSIC, "-filter_complex", ";".join(fc),
+    R.run(["ffmpeg", "-v", "error", "-y", *inp, "-stream_loop", "-1", "-i", MUSIC, *vin, "-filter_complex", ";".join(fc),
            "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-profile:v", "high", "-r", "30",
            "-c:a", "aac", "-b:a", "160k", "-t", f"{total:.3f}", "-movflags", "+faststart", out])
     print(" ", os.path.relpath(out, R.REPO), f"({total:.1f}s)", flush=True)

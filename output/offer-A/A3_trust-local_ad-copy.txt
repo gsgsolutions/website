@@ -8,7 +8,7 @@ DFW homeowners: GSG Solutions is based right here in Rowlett.
 
 Our team brings 15 years of construction experience, and we've completed 50+ projects since 2024. Licensed subcontractors, insured, Google Guaranteed.
 
-Get $1,500 off your remodel when you sign by December 31, 2026.
+Get $1,500 off your remodel when you sign by January 1, 2027.
 
 PRIMARY TEXT: BULLETS
 Why DFW homeowners choose GSG Solutions:
@@ -19,7 +19,7 @@ Why DFW homeowners choose GSG Solutions:
 ✔ Licensed subcontractors, insured, Google Guaranteed
 ✔ 1-year workmanship warranty
 
-$1,500 OFF your remodel, sign by 12/31/2026.
+$1,500 OFF your remodel, sign by 1/1/2027.
 Call (972) 559-4624
 
 HEADLINE (31 chars)
@@ -32,7 +32,7 @@ CTA BUTTON
 Call Now
 
 OFFER TERMS (for landing page / lead form)
-Offer: $1,500 off a GSG remodel. Contract must be signed by December 31, 2026. One per household. Cannot be combined with other offers.
+Offer: $1,500 off a GSG remodel. Contract must be signed by January 1, 2027. One per household. Cannot be combined with other offers.
 
 TARGETING (Ads Manager)
 Location: Rowlett, TX, +30 mi radius (covers Rockwall, Garland, Sachse, Wylie, Mesquite, Dallas). People living in this location.
