@@ -10,7 +10,7 @@ import render_v2 as V
 
 N = "U2:"   # footage/uploads-2026-11-28
 SHOTS = [  # (source, in, dur, motion, darkness 0..1)
-    (N+"85271EE7-88F4-41E2-980F-E81324F3DF96.mov", 5.5, 2.8, None, .62),
+    (N+"85271EE7-88F4-41E2-980F-E81324F3DF96.mov", 0.2, 2.8, None, .55),
     (N+"3F165B96-664C-45EA-A431-B582DFA0FC3A.mov", 9.5, 2.4, None, .55),
     (N+"3F165B96-664C-45EA-A431-B582DFA0FC3A.mov", 13.0, 2.3, None, .55),
     (N+"1D54EFCB-D9F5-43E5-8ED5-B5B68598CE6D.mov", 1.5, 2.2, None, .55),
