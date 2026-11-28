@@ -21,11 +21,11 @@ SHOTS = [  # (source, in, dur, motion, darkness, label)
     (N+"fd49d74e-5c57-48ec-bdd8-993813877d57.mp4", 0.3, 2.0, None, .55, "NEW FRAMING"),
     (N+"IMG_5715.mov", 5.0, 2.2, None, .55, "WATERPROOFING"),
     (N+"IMG_5716.mov", 3.0, 2.0, None, .55, "WATERPROOFING"),
-    (N+"rockwall-after-gold-sliding-door.jpg", 0, 2.6, "push", .42, "FINISHED"),
-    ("W:p6-rockwall-after-2.png", 0, 2.4, "pull", .42, "FINISHED"),
+    (N+"rockwall-after-gold-sliding-door.jpg", 0, 2.6, "push", .3, "FINISHED"),
+    ("W:p6-rockwall-after-2.png", 0, 2.4, "pull", .3, "FINISHED"),
 ]
 END_DUR = 5.2
-VO = [(8.95, "vo3.mp3"), (19.15, "vo2.mp3"), (24.15, "vo5.mp3")]   # B4 lines: trust / offer / call
+VO = [(4.35, "vo2.mp3"), (8.95, "vo3.mp3"), (19.25, "vo4.mp3"), (24.15, "vo5.mp3")]   # B4 lines: offer / trust / choose+date / call
 MDIR = os.path.join(R.REPO, "output/offer-B/motion")
 GOLD = V.ASS_GOLD; WHITE = "&H00FFFFFF"; MUTED = "&H00A8B5B9"
 
@@ -50,9 +50,12 @@ def ass(W, H, path):
     ln(0.15, 4.15, "Hired the cheapest", mid - fs(70), fs(96))
     ln(0.45, 4.15, "handyman?", mid + fs(40), fs(96), GOLD)
     ln(1.9, 4.15, "Think again.", mid + fs(170), fs(80))
-    # GSG way
-    ln(4.3, 8.85, "At GSG, it's done right.", mid - fs(30), fs(80))
-    ln(4.7, 8.85, "Every step. Start to finish.", mid + fs(70), fs(52), GOLD, "Inter SemiBold", False)
+    # small offer badge already during the hook (1.0-4.1 s)
+    ev.append(f"Dialogue: 2,{R.ts_ass(1.0)},{R.ts_ass(4.1)},Pill,,0,0,0,,{{\\an5\\pos({cx},{int(H*(.17 if tall else .08))})\\fad(200,150)\\fscx90\\fscy90\\t(0,250,\\fscx100\\fscy100)}}  FREE GLASS SHOWER DOOR  ")
+    # full offer right after the hook, with the voiceover (4.3-8.85 s)
+    ln(4.3, 8.85, "FREE", mid - fs(110), fs(300), GOLD, "Inter Black", False, "\\fscx95\\fscy95\\t(0,300,\\fscx100\\fscy100)")
+    ln(4.6, 8.85, "GLASS SHOWER DOOR", mid + fs(110), fs(80), WHITE, "Inter", True, "\\fsp2")
+    ln(4.9, 8.85, "with your full bathroom remodel", mid + fs(205), fs(46), MUTED, "Inter SemiBold", False)
     # trust list while VO line 3 plays
     items = ["15 years of experience", "Licensed subcontractors", "Insured", "Google Guaranteed", "1-year workmanship warranty"]
     x0 = cx - fs(400)
@@ -66,12 +69,11 @@ def ass(W, H, path):
         if sh[5]:
             ln(t + .1, t + sh[2], sh[5], ty, fs(36), GOLD, "Inter SemiBold", False, "\\fsp6")
         t += sh[2]
-    # offer over the finished shower
-    low = int(H * (.56 if tall else .74))
-    ln(19.1, 23.95, "FREE", low - fs(120), fs(210), GOLD, "Inter Black", False, "\\fscx95\\fscy95\\t(0,300,\\fscx100\\fscy100)")
-    ln(19.4, 23.95, "GLASS SHOWER DOOR", low + fs(30), fs(70), WHITE, "Inter", True, "\\fsp2")
-    ln(19.7, 23.95, "with your full bathroom remodel", low + fs(110), fs(42), "&H00F0F0F0", "Inter SemiBold", False)
-    ev.append(f"Dialogue: 2,{R.ts_ass(20.2)},{R.ts_ass(23.95)},Pill,,0,0,0,,{{\\an5\\pos({cx},{low + fs(200)})\\fad(220,200)}}  SIGN BY JANUARY 1, 2027  ")
+    # finished result: choose the door + deadline (19.1-23.95 s)
+    low = int(H * (.58 if tall else .80))
+    ln(19.1, 23.95, "You choose the door.", low - fs(70), fs(84))
+    ln(19.5, 23.95, "From our selection of glass shower doors.", low + fs(20), fs(42), "&H00F0F0F0", "Inter SemiBold", False)
+    ev.append(f"Dialogue: 2,{R.ts_ass(20.0)},{R.ts_ass(23.95)},Pill,,0,0,0,,{{\\an5\\pos({cx},{low + fs(115)})\\fad(220,200)}}  SIGN BY JANUARY 1, 2027  ")
     hdr = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "ScaledBorderAndShadow: yes", "",
            "[V4+ Styles]", "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
            "Style: Base,Inter,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H60000000,0,0,0,0,100,100,0,0,1,0,2,5,0,0,0,1",
